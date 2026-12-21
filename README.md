@@ -2,15 +2,19 @@
 
 I build bilingual booking workflows, data tools and Framer components. [Try my demos](https://wandersport.github.io/ws100-tools/) or [discuss a project on Contra](https://contra.com/daniel_vazquez_oqpny466/work).
 
+## Run four agents in your browser
+
+[Try Lead Atelier](https://wandersport.github.io/ws100-tools/open-agentic-web/). Pick a fictional business and follow the agents from form evidence to a bilingual booking handoff. Replay the same trigger, recover a failed delivery and see why the daily cap rejects a third request. No key or live contact is needed. [Inspect the agent graph, tests and source](https://github.com/Wandersport/open-agentic-lead-hub).
+
 ## Try a call without dialing
 
 [Open the English and Spanish voice simulator](https://wandersport.github.io/ws100-tools/voice-agent-demo/). Choose home services or a dental clinic, replay a duplicate booking and recover a failed CRM delivery. The browser uses fictional data and does not place calls.
 
-[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) is the companion TypeScript server with ConversationRelay, signed webhooks, a durable outbox and a native n8n workflow. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
+[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 26 automated tests include midcall language changes and concurrent duplicate deliveries. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
 
-## Four free agent skills
+## Seven free agent skills
 
-[Source and setup](https://github.com/Wandersport/wandersport-agent-skills) for Voice Webhook QA, Docker VPS Preflight, Framer Preflight Check and Website Audit Workflow. Install with the [skills.sh](https://skills.sh/) CLI: `npx skills add Wandersport/wandersport-agent-skills`. Browse approved editions on [ClawHub](https://clawhub.ai/Wandersport) and [Agensi](https://www.agensi.io/creators/wandersport). Marketplace availability varies by review status.
+[Source and setup](https://github.com/Wandersport/wandersport-agent-skills) for CI/CD Pipeline Audit, Postgres Migration Safety, MCP Server Ship Check, Voice Webhook QA, Docker VPS Preflight, Framer Preflight Check and Website Audit Workflow. Install with the [skills.sh](https://skills.sh/) CLI: `npx skills add Wandersport/wandersport-agent-skills`. Browse approved editions on [ClawHub](https://clawhub.ai/Wandersport) and [Agensi](https://www.agensi.io/creators/wandersport).
 
 ## Research tools
 
@@ -24,7 +28,7 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 
 ## Framer and templates
 
-[Depth Deck, $9](https://www.framer.com/marketplace/components/depth-deck/) turns stories into a keyboard accessible stack of cards. Browse [eight live components](https://www.framer.com/@daniel-vazquez-4206/) or the [All-7 Pro Kit, $24](https://contra.com/products/KYukrX8J-wandersport-framer-saa-s-ui-kit-all-5-components).
+[Wandersport Cmd Bar, free](https://www.framer.com/marketplace/components/wandersport-cmd-bar/) adds keyboard navigation. [Depth Deck, $9](https://www.framer.com/marketplace/components/depth-deck/) turns stories into a keyboard accessible stack of cards. Browse [nine live components](https://www.framer.com/@daniel-vazquez-4206/) or the [All-7 Pro Kit, $24](https://contra.com/products/KYukrX8J-wandersport-framer-saa-s-ui-kit-all-5-components).
 
 [Framer Component Shipper, $9](https://contra.com/products/dYT5xLWU-framer-component-shipper-agent-skill-and-qa-checklist) · [Apify PPE + MCP Shipper, $9](https://contra.com/products/rDlHc2dg-apify-ppe-mcp-shipper-agent-skill-and-release-guide) · [Pulse dashboard, $49](https://contra.com/products/Osz4sDpq-wandersport-pulse-interactive-saa-s-and-ai-dashboard-template) · [Concierge template, $39](https://contra.com/products/a8XfW1qg-wandersport-concierge-nextjs-private-practice-template)
 
