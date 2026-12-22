@@ -4,17 +4,17 @@ I build bilingual booking workflows, data tools and Framer components. [Try my d
 
 ## Run four agents in your browser
 
-[Try Lead Atelier](https://wandersport.github.io/ws100-tools/open-agentic-web/). Pick a fictional business and follow the agents from form evidence to a bilingual booking handoff. Replay the same trigger, recover a failed delivery and see why the daily cap rejects a third request. No key or live contact is needed. [Inspect the agent graph, tests and source](https://github.com/Wandersport/open-agentic-lead-hub).
+[Try Lead Atelier](https://wandersport.github.io/ws100-tools/open-agentic-web/). Choose a fictional Spanish workshop or UK physiotherapy practice and watch each handoff on the live agent graph. Check the form evidence, replay a duplicate and recover a failed delivery without using another slot. Export a printable HTML audit or the JSON trace. No provider key or live contact is needed. [Inspect the graph, tests and source](https://github.com/Wandersport/open-agentic-lead-hub).
 
 ## Try a call without dialing
 
-[Open the English and Spanish voice simulator](https://wandersport.github.io/ws100-tools/voice-agent-demo/). Choose home services or a dental clinic, replay a duplicate booking and recover a failed CRM delivery. The browser uses fictional data and does not place calls.
+[Open the English and Spanish voice simulator](https://wandersport.github.io/ws100-tools/voice-agent-demo/). Test a home service or dental booking, download the call transcript and edit a synthetic webhook in the HMAC verifier to see why a changed request fails. The browser does not place calls.
 
-[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 26 automated tests include midcall language changes and concurrent duplicate deliveries. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
+[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 36 automated tests cover language changes, concurrent duplicate deliveries, malformed callbacks and partial recovery. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
 
-## Seven free agent skills
+## Nine free agent skills
 
-[Source and setup](https://github.com/Wandersport/wandersport-agent-skills) for CI/CD Pipeline Audit, Postgres Migration Safety, MCP Server Ship Check, Voice Webhook QA, Docker VPS Preflight, Framer Preflight Check and Website Audit Workflow. Install with the [skills.sh](https://skills.sh/) CLI: `npx skills add Wandersport/wandersport-agent-skills`. Browse approved editions on [ClawHub](https://clawhub.ai/Wandersport) and [Agensi](https://www.agensi.io/creators/wandersport).
+[Source and setup](https://github.com/Wandersport/wandersport-agent-skills) for n8n Workflow Audit, Agentic Browser QA, CI/CD Pipeline Audit, Postgres Migration Safety, MCP Server Ship Check, Voice Webhook QA, Docker VPS Preflight, Framer Preflight Check and Website Audit Workflow. Install with the [skills.sh](https://skills.sh/) CLI: `npx skills add Wandersport/wandersport-agent-skills`. Browse approved editions on [ClawHub](https://clawhub.ai/Wandersport) and [Agensi](https://www.agensi.io/creators/wandersport).
 
 ## Research tools
 
