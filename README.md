@@ -28,7 +28,7 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 
 ## Framer and templates
 
-[Wandersport Atelier, free](https://www.framer.com/marketplace/templates/wandersport-atelier/) is a photography-led portfolio for architects and creative studios. One Framer CMS collection powers featured work, the archive and project pages. [Preview the studio](https://cautious-exceptions-480199.framer.app/).
+[Wandersport Atelier live preview](https://cautious-exceptions-480199.framer.app/) is a photography-led portfolio for architects and creative studios. One Framer CMS collection powers featured work, the archive and project pages.
 
 [Wandersport Cmd Bar, free](https://www.framer.com/marketplace/components/wandersport-cmd-bar/) adds keyboard navigation. [Depth Deck, $9](https://www.framer.com/marketplace/components/depth-deck/) turns stories into a keyboard accessible stack of cards. Browse [nine live components](https://www.framer.com/@daniel-vazquez-4206/) or the [All-7 Pro Kit, $24](https://contra.com/products/KYukrX8J-wandersport-framer-saa-s-ui-kit-all-5-components).
 
