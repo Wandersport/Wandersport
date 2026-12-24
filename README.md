@@ -6,13 +6,19 @@ I build bilingual booking workflows, data tools and Framer components. [Try my d
 
 [Try Lead Atelier](https://wandersport.github.io/ws100-tools/open-agentic-web/). Choose a fictional Spanish workshop or UK physiotherapy practice and watch each handoff on the live agent graph. Check the form evidence, replay a duplicate and recover a failed delivery without using another slot. Export a printable HTML audit or the JSON trace. No provider key or live contact is needed. [Inspect the graph, tests and source](https://github.com/Wandersport/open-agentic-lead-hub).
 
+## Plan a five game draft
+
+[Sidecall v2](https://wandersport.github.io/ws100-tools/c9-draft-coach/) compares five Fearless drafts side by side. Import CSV or JSON match history, try a ban and see which alternatives remain. [Source and sample format](https://github.com/Wandersport/cloud9-draft-coach).
+
 ## Try a call without dialing
 
-[Open the English and Spanish voice simulator](https://wandersport.github.io/ws100-tools/voice-agent-demo/). Test a home service or dental booking, download the call transcript and edit a synthetic webhook in the HMAC verifier to see why a changed request fails. The browser does not place calls.
+[Open the English and Spanish voice simulator](https://wandersport.github.io/ws100-tools/voice-agent-demo/). Complete a home service or dental booking, download the appointment as an `.ics` calendar event and check the transcript. The browser does not place calls.
 
-[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 36 automated tests cover language changes, concurrent duplicate deliveries, malformed callbacks and partial recovery. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
+[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 51 automated tests cover language changes, concurrent duplicate deliveries, malformed callbacks and partial recovery. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
 
-## Nine free agent skills
+## Eleven free agent skills
+
+[API Rate Limit Guard](https://github.com/Wandersport/wandersport-agent-skills/tree/main/skills/api-rate-limit-guard) checks retry budgets and duplicate charges. [LLM Eval Rubric Check](https://github.com/Wandersport/wandersport-agent-skills/tree/main/skills/llm-eval-rubric-check) tests claims against charts and tables.
 
 [Source and setup](https://github.com/Wandersport/wandersport-agent-skills) for n8n Workflow Audit, Agentic Browser QA, CI/CD Pipeline Audit, Postgres Migration Safety, MCP Server Ship Check, Voice Webhook QA, Docker VPS Preflight, Framer Preflight Check and Website Audit Workflow. Install with the [skills.sh](https://skills.sh/) CLI: `npx skills add Wandersport/wandersport-agent-skills`. Browse approved editions on [ClawHub](https://clawhub.ai/Wandersport) and [Agensi](https://www.agensi.io/creators/wandersport).
 
@@ -27,6 +33,8 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 * $5: [VS Code Extension Opportunity Finder](https://apify.com/wandersport/vscode-extension-opportunity-finder), [GitHub Repo Commercial Analyzer](https://apify.com/wandersport/github-repo-commercial-analyzer) and [Apify Store Opportunity Finder](https://apify.com/wandersport/apify-store-opportunity-finder)
 
 ## Framer and templates
+
+[WS Pricing Matrix, $9](https://www.framer.com/marketplace/components/ws-pricing-matrix/) compares plans with monthly and annual pricing, expandable features and mobile tabs.
 
 [Wandersport Atelier live preview](https://cautious-exceptions-480199.framer.app/) is a photography-led portfolio for architects and creative studios. One Framer CMS collection powers featured work, the archive and project pages.
 
