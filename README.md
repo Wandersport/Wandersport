@@ -14,7 +14,7 @@ I build bilingual booking workflows, data tools and Framer components. [Try my d
 
 [Open the English and Spanish voice simulator](https://wandersport.github.io/ws100-tools/voice-agent-demo/). Complete a home service or dental booking, download the appointment as an `.ics` calendar event and check the transcript. The browser does not place calls.
 
-[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 51 automated tests cover language changes, concurrent duplicate deliveries, malformed callbacks and partial recovery. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
+[Twilio Voice Booking Agent](https://github.com/Wandersport/twilio-voice-booking-agent) pairs ConversationRelay with signed webhooks, a durable outbox and native n8n. The protected call trigger starts in dry run mode. Its 56 automated tests cover language changes, concurrent duplicate deliveries, malformed callbacks, scheduler confirmation and private calendar downloads. [Agency Redesign Lead Machine](https://github.com/Wandersport/agency-redesign-lead-machine) and [WhatsApp Lead Qualifier](https://github.com/Wandersport/whatsapp-lead-qualifier) cover lead triage and first contact.
 
 ## Eleven free agent skills
 
