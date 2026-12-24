@@ -34,6 +34,8 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 
 ## Framer and templates
 
+[WS Phone Frame, free](https://www.framer.com/marketplace/components/ws-phone-frame/) turns an app screenshot into a mobile mockup. Choose a metallic finish, fit the screenshot and enable optional desktop tilt. [Preview it](https://personal-lynx-394844.framer.app/phone-frame).
+
 [WS Pricing Matrix, $9](https://www.framer.com/marketplace/components/ws-pricing-matrix/) compares plans with monthly and annual pricing, expandable features and mobile tabs.
 
 [Wandersport Atelier live preview](https://cautious-exceptions-480199.framer.app/) is a photography-led portfolio for architects and creative studios. One Framer CMS collection powers featured work, the archive and project pages.
