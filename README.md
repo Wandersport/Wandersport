@@ -2,6 +2,10 @@
 
 I build bilingual booking workflows, data tools and Framer components. [Try my demos](https://wandersport.github.io/ws100-tools/) or [discuss a project on Contra](https://contra.com/daniel_vazquez_oqpny466/work).
 
+## Check a tender amendment before you bid
+
+[Open AddendumTrace](https://wandersport.github.io/ws100-tools/addendum-trace/). Compare revised clauses with the original tender, follow the changes into individual cost lines and see how much margin is left. Try three fictional EU and US cases offline, then export a revision brief as HTML or JSON. [Source and optional server integrations](https://github.com/Wandersport/addendum-trace).
+
 ## Run four agents in your browser
 
 [Try Lead Atelier](https://wandersport.github.io/ws100-tools/open-agentic-web/). Choose a fictional Spanish workshop or UK physiotherapy practice and watch each handoff on the live agent graph. Check the form evidence, replay a duplicate and recover a failed delivery without using another slot. Export a printable HTML audit or the JSON trace. No provider key or live contact is needed. [Inspect the graph, tests and source](https://github.com/Wandersport/open-agentic-lead-hub).
