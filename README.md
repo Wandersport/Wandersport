@@ -4,7 +4,7 @@ I build bilingual booking workflows, data tools and Framer components. [Try my d
 
 ## Check a tender amendment before you bid
 
-[Open AddendumTrace](https://wandersport.github.io/ws100-tools/addendum-trace/). Compare revised clauses with the original tender, follow the changes into individual cost lines and see how much margin is left. Try three fictional EU and US cases offline, then export a revision brief as HTML or JSON. [Source and optional server integrations](https://github.com/Wandersport/addendum-trace).
+[Open AddendumTrace](https://wandersport.github.io/ws100-tools/addendum-trace/). Compare revised clauses with the original tender, follow the changes into individual cost lines and see how much margin is left. Try four fictional cases, including a bilingual Spanish municipal tender, or import your own text and cost schedule locally. Export a revision brief as HTML or JSON. [Source and optional server integrations](https://github.com/Wandersport/addendum-trace).
 
 ## Run four agents in your browser
 
