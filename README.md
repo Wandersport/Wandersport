@@ -46,6 +46,8 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 
 ## Framer and templates
 
+[WS Tablet Frame, free](https://www.framer.com/marketplace/components/ws-tablet-frame/) frames an app screenshot in portrait or landscape with a choice of three metallic finishes. [Try the orientation controls](https://personal-lynx-394844.framer.app/tablet-frame).
+
 [WS FAQ Accordion, free](https://www.framer.com/marketplace/components/ws-faq-accordion/) lets visitors expand one answer or several. [Try the keyboard controls](https://personal-lynx-394844.framer.app/faq-accordion).
 
 [WS Stat Counter, free](https://www.framer.com/marketplace/components/ws-stat-counter/) displays up to four metrics with custom labels and number formats. Count up on scroll or show final values for visitors who prefer reduced motion. [Preview the counter](https://personal-lynx-394844.framer.app/stat-counter).
