@@ -2,6 +2,14 @@
 
 I build bilingual booking workflows, data tools and Framer components. [Try my demos](https://wandersport.github.io/ws100-tools/) or [discuss a project on Contra](https://contra.com/daniel_vazquez_oqpny466/work).
 
+## Compare supplier prices
+
+[Try Price Diff](https://wandersport.github.io/ws100-tools/price-diff/) with two small CSVs or the built-in example. See which prices changed and why duplicate SKUs stay unmatched. Your files stay in your browser. For larger exports, [commission a $149 reconciliation report](https://contra.com/s/RbrboOUL-business-spreadsheet-reconciliation-compare-two-exports). Start with column names and approximate row counts, not customer records.
+
+## Preview a customer handoff
+
+Try the support menu in [English](https://wandersport.github.io/ws100-tools/whatsapp-qualifier/#support) or [español](https://wandersport.github.io/ws100-tools/whatsapp-qualifier/?lang=es#support). Pick a question, switch to after hours and see what a teammate would receive. The simulation sends nothing.
+
 ## Check a tender amendment before you bid
 
 [Open AddendumTrace](https://wandersport.github.io/ws100-tools/addendum-trace/). Compare revised clauses with the original tender, follow the changes into individual cost lines and see how much margin is left. Try four fictional cases, including a bilingual Spanish municipal tender, or import your own text and cost schedule locally. Export a revision brief as HTML or JSON. [Source and optional server integrations](https://github.com/Wandersport/addendum-trace).
@@ -37,6 +45,8 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 * $5: [VS Code Extension Opportunity Finder](https://apify.com/wandersport/vscode-extension-opportunity-finder), [GitHub Repo Commercial Analyzer](https://apify.com/wandersport/github-repo-commercial-analyzer) and [Apify Store Opportunity Finder](https://apify.com/wandersport/apify-store-opportunity-finder)
 
 ## Framer and templates
+
+[WS FAQ Accordion, free](https://www.framer.com/marketplace/components/ws-faq-accordion/) lets visitors expand one answer or several. [Try the keyboard controls](https://personal-lynx-394844.framer.app/faq-accordion).
 
 [WS Stat Counter, free](https://www.framer.com/marketplace/components/ws-stat-counter/) displays up to four metrics with custom labels and number formats. Count up on scroll or show final values for visitors who prefer reduced motion. [Preview the counter](https://personal-lynx-394844.framer.app/stat-counter).
 
