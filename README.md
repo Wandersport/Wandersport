@@ -66,4 +66,6 @@ Live runs use your own Apify account. Pricing below is per 1,000 outputs, plus s
 
 ## Fixed price services
 
+[Fiverr profile](https://www.fiverr.com/wandersport) · [n8n lead routing from $95](https://www.fiverr.com/wandersport/build-n8n-automation-for-lead-routing-webhooks-and-google-sheets-sync) · [US and UK B2B email setup from $150](https://www.fiverr.com/wandersport/set-up-instantly-or-smartlead-cold-email-dns-warmup-and-n8n-routing)
+
 [Spreadsheet reconciliation, $149](https://contra.com/s/RbrboOUL-business-spreadsheet-reconciliation-compare-two-exports) · [n8n lead automation, $350](https://contra.com/s/LOP6NBr2-custom-n8n-ai-lead-qualification-and-follow-up-automation) · [Custom operations app, $490](https://contra.com/s/667AEWs6-replace-fragile-spreadsheets-and-manual-ops-with-one-coded-web-app)
